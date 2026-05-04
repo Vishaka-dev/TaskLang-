@@ -1,0 +1,10 @@
+TASK A
+RUN "a.sh"
+
+TASK B
+RUN "b.sh"
+AFTER A
+
+TASK C
+RUN "c.sh"
+AFTER A, B
